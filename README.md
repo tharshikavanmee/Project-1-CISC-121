@@ -32,12 +32,15 @@ Merge sort: In order to determine where an additional shuttle bus should be sent
 3. Then you install the required library using pip install -r requirements.txt.
 4. Then run the program using python Project2_Tharshika_CISC121.py
 5. Open the URL displayed in the terminal to access the simulation
+
 **Requiremnets**
 - python 3
 - Gradio
+
 **Online Simulation**
 - Can see the simulation using this link below
 https://project-1-cisc-121-2.onrender.com/
+
 **Testing**
   
 - I tested it with only one shuttle stops containing a values with showed an error
