@@ -1,3 +1,4 @@
+import os
 # the input of the different shuttle stops and number of people at each stop
 shuttle_stops = [
     ("Grant Hall", 20),
@@ -184,4 +185,7 @@ demo = gr.Interface(
 
     description="Watch Merge Sort rank shuttle stops from most crowded to least crowded."
 )
-demo.queue().launch(share=True)
+demo.queue().launch(
+    server_name="0.0.0.0",
+    server_port=int(os.environ.get("PORT", 7860))
+)
