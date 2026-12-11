@@ -34,9 +34,13 @@ Merge sort: In order to determine where an additional shuttle bus should be sent
 - Can see the simulation using this link below
 https://project-1-cisc-121-2.onrender.com/
 **Testing**
+  
 - I tested it with only one shuttle stops containing a values with showed an error
+  
 <img width="737" height="634" alt="Screenshot 2026-12-11 at 4 51 59 PM" src="https://github.com/user-attachments/assets/6c952b84-1a37-4e9e-81f0-0279b450c58f" />
-- Also tested it with different number at the different shuttle stops to see if another stop had a higher one then before to see if it would change to the new one
+
+- Also tested it with different numbers at the different shuttle stops to see if another stop had a higher one then before to see if it would change to the new one
+
 <img width="752" height="611" alt="Screenshot 2026-12-11 at 4 52 24 PM" src="https://github.com/user-attachments/assets/0d201f72-6fb3-4ec1-94a4-1bc16a9f165a" />
 <img width="743" height="565" alt="Screenshot 2026-12-11 at 4 52 53 PM" src="https://github.com/user-attachments/assets/dca83a05-f5af-4692-9e8c-33f9d803f20f" />
 <img width="753" height="554" alt="Screenshot 2026-12-11 at 4 53 14 PM" src="https://github.com/user-attachments/assets/e182a1d1-63f3-4a8e-ada4-744eb49a240a" />
@@ -46,6 +50,9 @@ https://project-1-cisc-121-2.onrender.com/
 <img width="761" height="655" alt="Screenshot 2026-12-11 at 4 54 23 PM" src="https://github.com/user-attachments/assets/67c4f526-4ba0-4a7b-bbb3-1e0ff6a1ec8f" />
 <img width="758" height="648" alt="Screenshot 2026-12-11 at 4 54 43 PM" src="https://github.com/user-attachments/assets/b63ac206-3fe7-49a6-ba05-5c52164d909f" />
 <img width="734" height="616" alt="Screenshot 2026-12-11 at 4 55 05 PM" src="https://github.com/user-attachments/assets/802f88ef-24fd-44a2-9952-4373ca4fd6e5" />
+
 **Sources that were used to help with this project**
+
 https://chatgpt.com/share/6b1c74b9-f6b0-83e9-9d5d-6757c8b68d71
+
 https://www.geeksforgeeks.org/dsa/merge-sort/
