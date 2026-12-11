@@ -25,6 +25,7 @@ Merge sort: In order to determine where an additional shuttle bus should be sent
 **Algorithm design:** Begin with the input if the shuttle stops and the number of people at each stop; then you will check for missing names and if they have invalid numbers like negatives. It will display an error if it's incorrect, merge-sort the correct ones, then divide the list into smaller lists and repeat until it reaches one number, at which point it will start merging them in descending order. 
 
 <img width="1000" height="1415" alt="JPEG image-4E48-8BAA-DE-0" src="https://github.com/user-attachments/assets/15c7ef87-fada-41d3-b667-a9ed34498586" />
+
 **Steps to run Local**
 1. Download the project flies from github
 2. open the terminal in the project folder
