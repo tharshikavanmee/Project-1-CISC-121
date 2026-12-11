@@ -2,6 +2,7 @@
 **Shuttle stop crowd ranking.**
 This contains a list of campus stops with estimates containing crowd names and the crowd count. 
 Merge sort: In order to determine where an additional shuttle bus should be sent depending on the number of students waiting at each stop, I decided to develop a shuttle stop number ranking system using Merge sort for my project. Because merge sort effectively arranges shuttle stops in descending order, it has a time complexity of O(n log n). Visualizing each step of the sorting process is also made simpler by its divide-and-conquer strategy. Without taking into account variables like distance, bus capacity, or schedule, my app makes the assumption that the busiest shuttle stop should get the additional shuttle bus. The application requires at least one shuttle stop, proper stop names, and non-negative numbers even though merge sort does not require the data to be internally sorted. If these requirements are not met, the validator checks the input and shows an error message. Green indicates stops that have been added to the combined list, orange indicates the right sublist, and blue indicates the left sublist during Gradio simulation. Before getting the final rating and shuttle recommendation, users can watch the division, comparison, and merging phases. Without using built-in sorting routines, I constructed merge sort using recursion, list slicing, loops, and comparisons.
+
 <img width="865" height="496" alt="Screenshot 2026-12-11 at 2 20 39 PM" src="https://github.com/user-attachments/assets/99613de4-58d8-4b30-95d2-97cf45f240e1" />
 <img width="848" height="647" alt="Screenshot 2026-12-11 at 2 21 14 PM" src="https://github.com/user-attachments/assets/8efde5ec-da95-4c49-bb61-600064b9e011" />
 <img width="812" height="575" alt="Screenshot 2026-12-11 at 2 21 31 PM" src="https://github.com/user-attachments/assets/a9ee36f7-2d15-422c-a10a-9cb72fd585e6" />
@@ -15,11 +16,14 @@ Merge sort: In order to determine where an additional shuttle bus should be sent
 <img width="763" height="658" alt="Screenshot 2026-12-11 at 2 23 53 PM" src="https://github.com/user-attachments/assets/0e2f678a-19ac-4092-8ed9-8c041784635e" />
 <img width="788" height="645" alt="Screenshot 2026-12-11 at 2 24 22 PM" src="https://github.com/user-attachments/assets/d96cebeb-5cbb-433c-a916-e45e5e0d8f92" />
 <img width="798" height="634" alt="Screenshot 2026-12-11 at 2 24 48 PM" src="https://github.com/user-attachments/assets/d0d78cc6-300a-4b99-9f88-92d6eedc1c14" />
+
 **Computational Thinking:**
+
 **Decomposition:** Start by creating a list of shuttle stop names and the crowd number at each stop. Each crowd number is positive. Name a function that will divide the list of shuttle stops into smaller lists. Another function should compare the crowd numbers, combine the lists in descending order, identify the busiest stop, and recommend where an extra shuttle should be sent.
 **Pattern recognition:** Each stop contains a stop name and crowd number. The shuttle stops repeatedly and will divide into 2 halves until each list contains one or reaches 0 stops. During the merging, the algorithm will repeatedly compare the crowd numbers of 2 shuttle stops and use index [1] of each type.
 **Abstraction:** the information that is necessary is the shuttle name and the crowd number.
 **Algorithm design:** Begin with the input if the shuttle stops and the number of people at each stop; then you will check for missing names and if they have invalid numbers like negatives. It will display an error if it's incorrect, merge-sort the correct ones, then divide the list into smaller lists and repeat until it reaches one number, at which point it will start merging them in descending order. 
+
 <img width="1000" height="1415" alt="JPEG image-4E48-8BAA-DE-0" src="https://github.com/user-attachments/assets/15c7ef87-fada-41d3-b667-a9ed34498586" />
 **Steps to run Local**
 1. Download the project flies from github
